@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/logo.png" alt="Zarrino Pizzathon" width="94%" />
+</p>
+
 # Pizzathon – Zarrino Internal Hackathon 2025
 
 This repository documents the results of **Pizzathon**, an internal Zarrino hackathon with a full pizza-themed challenge.
@@ -116,7 +120,7 @@ These are the teams that participated in Pizzathon.
 > - For Questions 1–4, teams can later add markdown links to their work in this table  
 >   (e.g. GitHub repo, Figma file, demo, slide deck).
 
-| # | Team Name | Pizza Name (text) | Q1 – Coded Pizza | Q2 – Persian ASCII Name | Q3 – Branding & Marketing | Q4 – Final Presentation |
+| # | Team Name | Pizza Name | Q1 – Coded Pizza | Q2 – Persian ASCII Name | Q3 – Branding & Marketing | Q4 – Final Presentation |
 |---|-----------|-------------------|------------------|--------------------------|---------------------------|-------------------------|
 | 1 | CheeseCode | - | [link](#) | [link](#) | [link](#) | [link](#) |
 | 2 | Pepperoni | - | [link](#) | [link](#) | [link](#) | [link](#) |
@@ -133,9 +137,12 @@ Teams can now edit this table and:
 
 ---
 
-## Results
+<div align="center">
 
-🏆 **Best Team (Winner):**  
+### 🥇 Best Team (Winner)
+
 **برد پیت‌زا (مادر برد پیت)**
 
 Congratulations to all teams for the creativity, code, and pizza vibes! 🍕
+
+</div
